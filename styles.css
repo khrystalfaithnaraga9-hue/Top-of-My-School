@@ -1,0 +1,58 @@
+h1 {
+  color: white;
+  text-align: center;
+}
+
+div.lyrics {
+  text-align: center;  
+}
+
+div#wrap{
+  background-color: plum;
+  width: 50%;
+  margin:auto
+  } 
+
+div#songlink{
+  position: fixed;
+  bottom: 50;
+  left: 355px;
+  width: px;
+  border: 5px solid rgb(173, 91, 255);
+  background-color: rgb(206, 154, 255);
+  float: left;
+  line-height: 0;
+}
+
+#image{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 40%;
+}
+
+#link{
+  color: rgb(255, 76, 177);  
+}
+
+#play{
+  float: left;
+  clear: both;
+  margin-top: 30px;
+  margin-left: 10px;
+}
+
+.margin{
+  text-align: left;
+  margin-left: 70px;
+  margin-right: 30px;
+}
+
+#name{
+  position: relative;
+  top: 10;
+}
+
+#link2{
+  line-height: 0.2;
+}
